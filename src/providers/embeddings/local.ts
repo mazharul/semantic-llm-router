@@ -2,6 +2,7 @@ import { Utils } from '../../../types';
 // Note: onnxruntime-node is a peer dependency
 let ort: any;
 try {
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
     ort = require('onnxruntime-node');
 } catch (e) {
     // handled in constructor
@@ -33,7 +34,7 @@ export class LocalEmbeddingProvider implements EmbeddingProvider {
             try {
                 this.session = await ort.InferenceSession.create(this.modelPath);
             } catch (error) {
-                throw new Error(`Failed to load local ONNX model from '${this.modelPath}': ${error}`);
+                throw new Error(`Failed to load local ONNX model from '${this.modelPath}': ${error} `);
             }
         }
     }

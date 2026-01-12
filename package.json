@@ -7,6 +7,7 @@
   "scripts": {
     "build": "tsc",
     "test": "vitest",
+    "lint": "eslint \"src/**/*.ts\" \"test/**/*.ts\"",
     "prepublishOnly": "npm run build"
   },
   "keywords": [
@@ -50,14 +51,19 @@
   },
   "devDependencies": {
     "@aws-sdk/client-bedrock-runtime": "^3.0.0",
+    "@eslint/js": "^9.39.2",
     "@types/better-sqlite3": "^7.6.0",
     "@types/node": "^20.0.0",
     "@types/uuid": "^10.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.53.0",
+    "@typescript-eslint/parser": "^8.53.0",
     "cohere-ai": "^7.0.0",
+    "eslint": "^9.39.2",
     "onnxruntime-node": "^1.18.0",
     "openai": "^4.0.0",
     "ts-node": "^10.9.0",
     "typescript": "^5.0.0",
+    "typescript-eslint": "^8.53.0",
     "vitest": "^2.0.0"
   }
 }

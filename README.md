@@ -1,4 +1,8 @@
 # Semantic LLM Router
+> [!WARNING]
+> **🚧 Work in Progress 🚧**
+> 
+> This library is currently under active development. The code has **not yet been properly tested with various providers**. APIs and configuration options may change. Use in production with caution.
 
 ![NPM Version](https://img.shields.io/npm/v/semantic-llm-router)
 ![License](https://img.shields.io/npm/l/semantic-llm-router)

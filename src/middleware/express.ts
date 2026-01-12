@@ -7,11 +7,9 @@ export interface ExpressMiddlewareConfig {
     abortOnBlock?: boolean; // Send 403 immediately if blocked (default: true)
 }
 
-declare global {
-    namespace Express {
-        interface Request {
-            routeResult?: any;
-        }
+declare module 'express-serve-static-core' {
+    interface Request {
+        routeResult?: any;
     }
 }
 
