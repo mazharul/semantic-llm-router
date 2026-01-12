@@ -1,0 +1,63 @@
+{
+  "name": "semantic-llm-router",
+  "version": "1.0.0",
+  "description": "A hybrid intent classifier that combines fast semantic routing with LLM fallback. Self-improves over time via data flywheel.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "intent-classification",
+    "semantic-router",
+    "llm",
+    "chatbot",
+    "ai",
+    "semantic-llm-router"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "better-sqlite3": "^11.0.0",
+    "express": "^5.2.1",
+    "fastify": "^5.6.2",
+    "fastify-plugin": "^5.1.0",
+    "uuid": "^11.0.0",
+    "zod": "^3.23.8"
+  },
+  "peerDependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.0.0",
+    "cohere-ai": "^7.0.0",
+    "onnxruntime-node": "^1.0.0",
+    "openai": "^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@aws-sdk/client-bedrock-runtime": {
+      "optional": true
+    },
+    "cohere-ai": {
+      "optional": true
+    },
+    "onnxruntime-node": {
+      "optional": true
+    },
+    "openai": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.0.0",
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/node": "^20.0.0",
+    "@types/uuid": "^10.0.0",
+    "cohere-ai": "^7.0.0",
+    "onnxruntime-node": "^1.18.0",
+    "openai": "^4.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0",
+    "vitest": "^2.0.0"
+  }
+}
