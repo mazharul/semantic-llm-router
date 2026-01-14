@@ -29,7 +29,7 @@ describe('Express Middleware', () => {
         });
         await router.initialize();
         // Mock route method to strictly control output
-        // @ts-expect-error - Mocking read-only/private property if needed
+        // Mocking read-only/private property if needed
         router.route = vi.fn().mockResolvedValue({
             intent: 'test_intent',
             confidence: 1.0,
@@ -53,7 +53,7 @@ describe('Express Middleware', () => {
     });
 
     it('should block if guardrail triggers and abortOnBlock is true', async () => {
-        // @ts-expect-error - Mocking read-only/private property if needed
+        // Mocking read-only/private property if needed
         router.route = vi.fn().mockResolvedValue({
             intent: 'blocked',
             confidence: 1,

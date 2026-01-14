@@ -620,4 +620,4 @@ The semantic router targets the head and torso. The LLM fallback handles the tai
 
 ---
 
-*Open source implementation: github.com/[repo]/semantic-llm-router*
+*Open source implementation: github.com/mazharul/semantic-llm-router*
