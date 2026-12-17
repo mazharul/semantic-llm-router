@@ -1,12 +1,8 @@
 # Semantic LLM Router
-> [!WARNING]
-> **🚧 Work in Progress 🚧**
-> 
-> This library is currently under active development. The code has **not yet been properly tested with various providers**. APIs and configuration options may change. Use in production with caution.
+> [!NOTE]
+> **Early release.** The core router, LLM fallback, flywheel and guardrails are in place. Provider coverage is still being tested, and the API may change before a 1.0 release on npm.
 
-![NPM Version](https://img.shields.io/npm/v/semantic-llm-router)
-![License](https://img.shields.io/npm/l/semantic-llm-router)
-![Build Status](https://img.shields.io/github/actions/workflow/status/yourusername/semantic-llm-router/ci.yml)
+![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 
 **Semantic LLM Router** is a TypeScript-first intent classification library that combines the speed and cost-effectiveness of semantic routing (embedding-based) with the flexibility and accuracy of LLM fallbacks.
 
@@ -22,8 +18,13 @@ It is designed to "learn" over time using a Flywheel mechanism that promotes hig
 
 ## Installation
 
+The package is not on npm yet. To try it, clone the repository and build it:
+
 ```bash
-npm install semantic-llm-router
+git clone https://github.com/mazharul/semantic-llm-router.git
+cd semantic-llm-router
+npm install
+npm run build
 ```
 
 ## Quick Start
